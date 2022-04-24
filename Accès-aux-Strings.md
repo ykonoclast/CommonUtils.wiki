@@ -1,6 +1,9 @@
 # Généralités
 Les Strings d'un module sont lues dans le répertoire "strings", via le fichier "exceptions.properties" et "generalstrings.properties"
 
+Pour que cette fonctionnalité marche le module appelant doit avoir dans son module-info la ligne :
+opens res.[nom-module-tireté].strings
+
 # Strings générales
 La méthode getString(String p_property, Locale p_locale) est disponible dans une instance de FileResourceHelper.
 Elle prend en paramétre la property dans generalstrings.properties et une locale.
