@@ -10,7 +10,9 @@ Tous les tableaux sont des ArrayLists.
 
 Exemple : Soit le fichier YAML suivant :
 `{`
+
     `"traits": ["physique", "coordination", "mental", "volonté", "présence"],`
+
     `"lbl_attaque": "attaque",`
     `"lbl_parade": "parade",`
     `"lbl_metier": "art & métier",`
