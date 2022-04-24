@@ -14,5 +14,5 @@ Dans le répertoire de module, trois sous-répertoires (tous facultatifs si l'on
 * le jar de SnakeYaml2 version modularisée doit être sur le modulepath de l'application appelant CommonUtils
 * le module-info des modules appelant doit utiliser la directive "opens" pour chacun des trois répertoires standards de CommonUtils (sous la forme de package). Ce sera re-précisé dans les pages détaillant les accès.
 
-#point d'entrée général
+# Point d'entrée général
 L'accès aux fonctionnalités se fait par la classe FileResourceHelper, précisément sa méthode getInstance, laquelle prend le nom de module en paramétre (utiliser getClass().getModule().getName() comme paramétre). L'instance retournée permet d'accéder aux méthodes exploitant les ressources, voir pages dédiées pour cela.
