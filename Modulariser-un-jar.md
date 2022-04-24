@@ -1,4 +1,4 @@
-Le script suivant prend en paramétre un fichier .jar et le modularise, ce peut être utilisé pour produise une version modulaire de SankeYaml.jar par exemple.
+Le script suivant prend en paramétre un fichier .jar et le modularise, ce peut être utilisé pour produise une version modulaire de SnakeYaml.jar par exemple.
 
 `#!/bin/sh`
 
