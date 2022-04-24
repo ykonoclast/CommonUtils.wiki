@@ -1,4 +1,5 @@
 # Généralités
+
 Les fichiers YAML d'un module sont lus dans le répertoire "YAML", les noms des fichiers et les sous-répertoires sont libres.
 
 # Mise en oeuvre
