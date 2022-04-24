@@ -2,6 +2,10 @@
 
 Les fichiers YAML d'un module sont lus dans le répertoire "YAML", les noms des fichiers et les sous-répertoires sont libres.
 
+Pour que cette fonctionnalité marche le module appelant doit avoir dans son module-info la ligne :
+opens res.[nom-module-tireté].YAML
+
+
 # Mise en oeuvre
 La méthode Map<String, Object> getYamlDoc(String p_path) de FileResourceHelper renvoie le contenu complet d'un fichier YAML sous la forme d'une Map.
 Dans cette Map :
