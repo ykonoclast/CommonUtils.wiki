@@ -2,7 +2,7 @@
 Les properties d'un module sont lues dans le répertoire "app", les noms des fichiers et les sous-répertoires sont libres.
 
 Pour que cette fonctionnalité marche le module appelant doit avoir dans son module-info la ligne :
-opens res.[nom-module-tireté].strings
+opens res.[nom-module-tireté].app
 
 
 # Mise en oeuvre
