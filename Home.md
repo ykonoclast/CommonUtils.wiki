@@ -11,7 +11,7 @@ Dans le répertoire de module, trois sous-répertoires (tous facultatifs si l'on
 
 
 ## Prérequis techniques
-* le jar de SnakeYaml2 version modularisée doit être sur le modulepath de l'application appelant CommonUtils
+* le jar de SnakeYaml2 (SnakeYaml-engine) version modularisée doit être sur le modulepath de l'application appelant CommonUtils
 * le module-info des modules appelant doit utiliser la directive "opens" pour chacun des trois répertoires standards de CommonUtils (sous la forme de package). Ce sera re-précisé dans les pages détaillant les accès.
 
 # Point d'entrée général
